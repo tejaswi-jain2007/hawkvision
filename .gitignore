@@ -1,0 +1,22 @@
+# Python / Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+gsplat_env/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Generated Data & Databases
+data/hawkvision.db
+data/projects/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
